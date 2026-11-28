@@ -1,0 +1,18 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local SQLite database (auto-created on startup)
+*.db
+*.sqlite3
+
+# Environment variables & OS files
+.env
+.DS_Store
+Thumbs.db
